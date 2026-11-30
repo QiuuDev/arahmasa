@@ -1,0 +1,10 @@
+﻿
+# Added for safe GitHub push
+.env
+.env.*
+!.env.example
+*.zip
+*.log
+Thumbs.db
+.DS_Store
+
